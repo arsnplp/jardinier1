@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Mas-if de Provence — Jardinier Paysagiste
+   Mas-if de Provence, Jardinier Paysagiste
    Script unique du site. Vanilla JS, aucune dépendance.
 
    Sommaire :
@@ -90,7 +90,7 @@
 
       /* Sur grand écran, le clic OUVRE toujours : il ne referme pas un menu
          déjà déplié par le survol (sinon le pointeur reste dessus et rien ne
-         le rouvre — le bouton paraît cassé). Sur mobile, le clic bascule. */
+         le rouvre : le bouton paraît cassé). Sur mobile, le clic bascule. */
       subToggle.addEventListener("click", function (e) {
         e.preventDefault();
         cancelClose();
@@ -339,7 +339,7 @@
      7. INDICATEUR « OUVERT / FERMÉ MAINTENANT »
      ----------------------------------------------------------------------
      Alimente tout élément portant [data-open-now] (page contact).
-     Les horaires sont en minutes depuis minuit, heure de Paris — si vous
+     Les horaires sont en minutes depuis minuit, heure de Paris : si vous
      changez les horaires du site, mettez CE tableau à jour aussi.
      -------------------------------------------------------------------- */
   function initOpenNow() {

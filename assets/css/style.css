@@ -1,12 +1,12 @@
 /* ==========================================================================
-   Mas-if de Provence — Jardinier Paysagiste · feuille de style unique.
+   Mas-if de Provence, Jardinier Paysagiste · feuille de style unique.
    Aucune dépendance externe. Sections numérotées 01 à 22 ci-dessous.
    Charte : vert profond + terre cuite + sable + crème (variables en 02).
    ========================================================================== */
 
 /* 01 POLICES AUTO-HÉBERGÉES
    Outfit (titres) + Inter (texte), polices variables, sous-ensemble latin.
-   Fichiers présents dans /assets/fonts/ — licence SIL OFL, usage commercial libre. */
+   Fichiers présents dans /assets/fonts/ : licence SIL OFL, usage commercial libre. */
 @font-face {
   font-family: "Outfit";
   src: url("/assets/fonts/outfit-latin.woff2") format("woff2");
@@ -24,7 +24,7 @@
 
 /* 02 VARIABLES DE CHARTE */
 :root {
-  /* Palette — ★ = couleur fournie par le client (voir README) */
+  /* Palette : ★ = couleur fournie par le client (voir README) */
   --green-900: #04301A;
   --green-800: #064A28;  /* ★ */
   --green-700: #0B5A30;
@@ -500,7 +500,7 @@ hr { border: 0; border-top: 1px solid var(--line); margin: var(--sp-6) 0; }
 .ba:focus-within .ba__line { box-shadow: 0 0 0 3px var(--accent-dark); }
 .ba__tag--b { left: auto; right: 12px; }
 
-/* Cartes de contact (page /contact/) — s'appuient sur .card */
+/* Cartes de contact (page /contact/) : s'appuient sur .card */
 a.card { text-decoration: none; color: inherit; }
 .cico {
   display: grid; place-items: center; width: 46px; height: 46px; margin-bottom: var(--sp-4);

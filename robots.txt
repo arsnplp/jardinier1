@@ -1,4 +1,4 @@
-# robots.txt — Mas-if de Provence, jardinier paysagiste à Meyrargues
+# robots.txt : Mas-if de Provence, jardinier paysagiste à Meyrargues
 
 User-agent: *
 Allow: /

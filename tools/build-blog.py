@@ -94,7 +94,7 @@ def main():
     change |= remplace(os.path.join(ROOT, "sitemap.xml"), bloc_sitemap(arts))
     if "--check" in sys.argv:
         if change:
-            sys.exit("!! /blog/ ou sitemap.xml ne sont pas à jour — lancez tools/build-blog.py")
+            sys.exit("!! /blog/ ou sitemap.xml ne sont pas à jour : lancez tools/build-blog.py")
         print("à jour : %d articles" % len(arts))
         return
     print("%d articles écrits : %s" % (len(arts), ", ".join(a["slug"] for a in arts)))
