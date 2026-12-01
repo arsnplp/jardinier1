@@ -44,7 +44,9 @@
       "cardTitle": "Le calendrier du jardin, mois par mois",
       "tag": "Entretien",
       "saison": "hiver",
-      "brief": "Un calendrier pratique et vraiment local : que faire chaque mois dans un jardin du Pays d'Aix. Insister sur les spécificités provençales : la taille avant la reprise, le débroussaillement avant l'été, l'automne comme saison de plantation, la coupure de l'arrosage. Structurer en quatre saisons plutôt qu'en douze paragraphes secs. Renvoyer vers plusieurs pages prestation au fil du texte."
+      "brief": "Un calendrier pratique et vraiment local : que faire chaque mois dans un jardin du Pays d'Aix. Insister sur les spécificités provençales : la taille avant la reprise, le débroussaillement avant l'été, l'automne comme saison de plantation, la coupure de l'arrosage. Structurer en quatre saisons plutôt qu'en douze paragraphes secs. Renvoyer vers plusieurs pages prestation au fil du texte.",
+      "status": "published",
+      "publishedAt": "2026-12-01"
     },
     {
       "slug": "desherber-sans-produits",
