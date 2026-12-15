@@ -72,7 +72,9 @@
       "cardTitle": "Protéger son jardin du mistral",
       "tag": "Aménagement",
       "saison": "hiver",
-      "brief": "Expliquer concrètement ce que le mistral fait à un jardin : dessèchement, casse des jeunes sujets, déformation des arbres, envol du paillage. Les parades : brise-vent végétal plutôt que plein, tuteurage correct des jeunes plantations, choix d'essences souples, orientation des massifs, paillage lesté. Expliquer pourquoi un mur plein crée des turbulences alors qu'une haie filtre le vent."
+      "brief": "Expliquer concrètement ce que le mistral fait à un jardin : dessèchement, casse des jeunes sujets, déformation des arbres, envol du paillage. Les parades : brise-vent végétal plutôt que plein, tuteurage correct des jeunes plantations, choix d'essences souples, orientation des massifs, paillage lesté. Expliquer pourquoi un mur plein crée des turbulences alors qu'une haie filtre le vent.",
+      "status": "published",
+      "publishedAt": "2026-12-15"
     },
     {
       "slug": "terrassement-eaux-de-pluie",
