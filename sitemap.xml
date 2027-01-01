@@ -158,6 +158,12 @@
   </url>
   <!-- BLOG:AUTO-START -->
   <url>
+    <loc>https://midpjardin.fr/blog/debroussaillement-obligations-legales/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://midpjardin.fr/blog/mistral-proteger-jardin/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>yearly</changefreq>
